@@ -1,0 +1,1 @@
+{"description":"The single sentence of apology an AI assistant owes the person it works for.","license":"MIT","main":"main.ts","name":"the-one-sentence-apology-your-agent-owes-you","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
